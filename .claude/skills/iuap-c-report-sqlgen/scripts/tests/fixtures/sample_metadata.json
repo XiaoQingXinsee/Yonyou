@@ -1,0 +1,106 @@
+{
+  "code": "200",
+  "message": "success",
+  "data": {
+    "uri": "/yonyou/bip/report/so/saleorder",
+    "tableName": "so_saleorder_h",
+    "businessObjectCode": "so_saleorder",
+    "domain": "c-so",
+    "schema": "cso_db",
+    "data": {
+      "uri": "/yonyou/bip/report/so/saleorder",
+      "tableName": "so_saleorder_h",
+      "businessObjectCode": "so_saleorder",
+      "displayName": "销售订单",
+      "domain": "c-so",
+      "businessProperties": [
+        {
+          "name": "head",
+          "displayName": "表头",
+          "uri": "/yonyou/bip/so/saleorder/head",
+          "tableName": "so_saleorder_h",
+          "allTables": ["so_saleorder_h"]
+        },
+        {
+          "name": "body",
+          "displayName": "表体",
+          "uri": "/yonyou/bip/so/saleorder/body",
+          "tableName": "so_saleorder_b",
+          "allTables": ["so_saleorder_b"]
+        }
+      ],
+      "attributes": [
+        {
+          "name": "billno",
+          "displayName": "单据编号",
+          "columnName": "billno",
+          "tableName": "so_saleorder_h",
+          "type": "String",
+          "biztype": "text",
+          "dataTypeMetaType": "Basic"
+        },
+        {
+          "name": "pk_org",
+          "displayName": "销售组织",
+          "columnName": "pk_org",
+          "tableName": "so_saleorder_h",
+          "type": "参照类型，此处为参照对象id，long类型，需使用toString()",
+          "biztype": "quote",
+          "typeUri": "/yonyou/bip/org/adminOrg",
+          "dataTypeMetaType": "Class"
+        },
+        {
+          "name": "billdate",
+          "displayName": "单据日期",
+          "columnName": "dbilldate",
+          "tableName": "so_saleorder_h",
+          "type": "Date",
+          "biztype": "date",
+          "dataTypeMetaType": "Basic"
+        },
+        {
+          "name": "num",
+          "displayName": "数量",
+          "columnName": "nnum",
+          "tableName": "so_saleorder_b",
+          "type": "Decimal",
+          "biztype": "number",
+          "dataTypeMetaType": "Basic"
+        },
+        {
+          "name": "price",
+          "displayName": "单价",
+          "columnName": "ntaxprice",
+          "tableName": "so_saleorder_b",
+          "type": "Money",
+          "biztype": "number",
+          "dataTypeMetaType": "Money"
+        }
+      ],
+      "associationAttributes": [
+        {
+          "name": "customer",
+          "displayName": "客户",
+          "columnName": "pk_customer",
+          "tableName": "so_saleorder_h",
+          "type": "参照类型，此处为参照对象id，long类型，需使用toString()",
+          "biztype": "quote",
+          "typeUri": "/yonyou/bip bd/customer",
+          "dataTypeMetaType": "Class"
+        }
+      ],
+      "keyAttribute": {
+        "name": "id",
+        "columnName": "id",
+        "tableName": "so_saleorder_h",
+        "classUri": "/yonyou/bip/so/saleorder"
+      },
+      "codeAttribute": {
+        "name": "billno",
+        "columnName": "billno",
+        "tableName": "so_saleorder_h",
+        "classUri": "/yonyou/bip/so/saleorder"
+      }
+    }
+  }
+}

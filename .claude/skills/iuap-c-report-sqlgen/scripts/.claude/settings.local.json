@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(open /Users/zhangchaocai/.claude/image-cache/f0c28fd0-b3ee-4313-a416-a5b36f6918c4/1.png)",
+      "Read(//Users/zhangchaocai/.claude/**)",
+      "Bash(bash *)",
+      "Bash(python3 *)",
+      "Bash(python scripts/ultimate_metadata_query.py --config config.yaml --allbillname \"销售订单\" --verbose)",
+      "Bash(ping -c 1 c1pocpro.yonyoucloud.com)"
+    ]
+  }
+}
